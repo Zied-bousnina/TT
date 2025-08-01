@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  background-color: black;
+}
+/* styles.css ou tailwind.css */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@layer utilities {
+  .custom-scrollbar {
+    &::-webkit-scrollbar {
+      width: 0.5rem;
+    }
+
+    &::-webkit-scrollbar-track {
+      background-color: #f3f4f6; /* gray-100 */
+      border-radius: 9999px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background-color: #d1d5db; /* gray-300 */
+      border-radius: 9999px;
+    }
+
+    /* Dark mode overrides */
+    .dark &::-webkit-scrollbar-track {
+      background-color: #404040; /* neutral-700 */
+    }
+
+    .dark &::-webkit-scrollbar-thumb {
+      background-color: #737373; /* neutral-500 */
+    }
+  }
+}
+
+@media (max-width: 950px) {
+  .flash-image {
+    width: 10.75rem;
+    height: 10.75rem;
+  }
+}
+
+@media (min-width: 951px) and (max-width: 1127px) {
+  .flash-image {
+    width: 19.5rem;
+    height: 19.5rem;
+  }
+}
+
+@media (min-width: 1128px) {
+  .flash-image {
+    width: 22.5rem;
+    height: 22.5rem;
+  }
+}
+
+@media (max-width: 743px) {
+  .shop-image {
+    width: 7.33331rem;
+    height: 7.33331rem;
+  }
+}
+
+@media (min-width: 744px) and (max-width: 949px) {
+  .shop-image {
+    width: 13.16669rem;
+    height: 13.16669rem;
+  }
+}
+
+@media (min-width: 950px) {
+  .shop-image {
+    width: 15.16669rem;
+    height: 15.16669rem;
+  }
+}
